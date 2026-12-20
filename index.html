@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#FAF8F3">
+<title>职场送礼指北 · 根本没有这样的galgame</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="game-root" id="root">
+
+  <img class="scene" id="scene" alt="场景">
+  <div class="scene-ph" id="scenePh">
+    <div class="ph-inner">
+      <div class="ph-role" id="phRole"></div>
+      <div class="ph-expr" id="phExpr"></div>
+      <div class="ph-tag">图片占位</div>
+    </div>
+  </div>
+
+  <div class="dialogue hidden" id="dialogue" role="button" tabindex="0">
+    <div class="dlg-head">
+      <span class="name" id="name"></span>
+      <span class="expr" id="expr"></span>
+    </div>
+    <div class="orig" id="orig"></div>
+    <div class="text" id="text"></div>
+    <div class="next-tip" id="nextTip">▼ 点击继续</div>
+  </div>
+
+  <div class="choice hidden" id="choice"></div>
+  <div class="float-layer" id="floatLayer"></div>
+  <div class="chapter hidden" id="chapter"></div>
+
+  <div class="modal hidden" id="modal">
+    <div class="modal-mask"></div>
+    <div class="scroll">
+      <div class="scroll-rod top"></div>
+      <div class="scroll-body">
+        <div class="scroll-title" id="modalTitle"></div>
+        <div class="scroll-content" id="modalContent"></div>
+        <div class="scroll-actions" id="modalActions"></div>
+      </div>
+      <div class="scroll-rod bottom"></div>
+    </div>
+  </div>
+
+  <div class="title-screen" id="titleScreen">
+    <div class="petals" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="title-inner">
+      <div class="title-main">跨文化职场送礼指北</div>
+      <div class="title-sub">～根本没有这样的 galgame～</div>
+      <div class="title-deco">♡ ✿ ♡</div>
+      <div class="title-btns">
+        <button class="tbtn" id="btnNew">开始新游戏</button>
+        <button class="tbtn hidden" id="btnContinue">继续游戏</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="ending-screen hidden" id="endingScreen">
+    <img class="ending-img" id="endingImg" alt="结局画面">
+    <div class="ending-panel">
+      <div class="ending-title" id="endingTitle"></div>
+      <div class="ending-text" id="endingText"></div>
+      <div class="ending-actions" id="endingActions"></div>
+    </div>
+  </div>
+
+  <div class="rotate-tip">请竖屏游玩以获得最佳体验</div>
+</div>
+<script src="game.js"></script>
+</body>
+</html>
